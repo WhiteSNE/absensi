@@ -22,10 +22,11 @@ Every change must add an entry (see `AGENTS.md`).
 
 ### Added — README, CI workflow, GitHub-ready repo
 - `README.md`: setup (PostgreSQL), demo accounts, commands, password-reset mail note, project structure.
-- `.github/workflows/ci.yml`: Pint, PHPStan, PHPUnit (SQLite) on PHP 8.4 + Vite build on Node 22.
+- `.github/workflows/ci.yml`: one job with PHP 8.4 + Node 22 — Pint, PHPStan, PHPUnit (SQLite), then Vite build (Wayfinder needs `vendor/`). Removed the starter-kit `tests.yml` that duplicated it.
+- `phpunit.xml`: dropped the empty `Unit` testsuite (only `Feature` remains).
 - `.env.example` aligned with the docs: `pgsql` connection, `APP_NAME=Absensi`, Indonesian locale, mail-from note.
 - `.gitignore` ignores `database/*.sqlite`.
-- Files: `README.md`, `.github/workflows/ci.yml`, `.env.example`, `.gitignore`.
+- Files: `README.md`, `.github/workflows/ci.yml`, `phpunit.xml`, `.env.example`, `.gitignore`.
 
 ### Changed — Login form order: forgot-password above remember-me
 - "Lupa password?" moved out of the password label row to its own right-aligned row directly below the password field, above **Ingat saya**.
