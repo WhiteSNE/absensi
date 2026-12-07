@@ -77,6 +77,5 @@ docs/changelogs/                                # index + satu file per tanggal 
 
 ## Dokumentasi
 
-- Spesifikasi: [`docs/dokumentasi_agent_absensi_os.md`](docs/dokumentasi_agent_absensi_os.md)
 - Fitur: [`docs/feature/`](docs/feature)
 - Perubahan: [`docs/changelogs/`](docs/changelogs) (index `CHANGELOG.md`, entri per tanggal `YYYY-MM-DD.md`)

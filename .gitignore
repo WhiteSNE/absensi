@@ -45,3 +45,6 @@ yarn-error.log
 /opencode.jsonc
 
 /database/*.sqlite
+
+# Local agent spec, not published
+/docs/dokumentasi_agent_absensi_os.md
