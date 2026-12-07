@@ -72,11 +72,11 @@ app/Services/AttendanceService.php              # aturan clock in/out
 app/Models/{Site,Employee,Attendance,User}.php
 resources/views/                                # Blade (publik, user, admin)
 docs/feature/                                   # dokumentasi per fitur
-docs/changelogs/CHANGELOG.md                    # catatan perubahan
+docs/changelogs/                                # index + satu file per tanggal (YYYY-MM-DD.md)
 ```
 
 ## Dokumentasi
 
 - Spesifikasi: [`docs/dokumentasi_agent_absensi_os.md`](docs/dokumentasi_agent_absensi_os.md)
 - Fitur: [`docs/feature/`](docs/feature)
-- Perubahan: [`docs/changelogs/CHANGELOG.md`](docs/changelogs/CHANGELOG.md)
+- Perubahan: [`docs/changelogs/`](docs/changelogs) (index `CHANGELOG.md`, entri per tanggal `YYYY-MM-DD.md`)
