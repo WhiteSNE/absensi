@@ -49,8 +49,8 @@ jobs:
       - name: Static analysis
         run: ./vendor/bin/phpstan analyse --no-progress --memory-limit=1G
 
-      - name: Tests
-        run: php artisan test
-
       - name: Build assets
         run: npm run build
+
+      - name: Tests
+        run: php artisan test
